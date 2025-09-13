@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            height: 2000px; /* Chiều cao lớn để có thể cuộn */
+        }
+        .header {
+            height: 200px;
+            background-color: lightgray;
+        }
+        .content {
+            display: flex;
+            height: calc(100% - 200px); /* Chiều cao trừ đi phần header */
+            overflow: hidden;
+        }
+        .left_main {
+            width: 30%;
+            background-color: lightblue;
+            position: relative;
+        }
+        .right_main {
+            width: 70%;
+            height: 100%;
+            overflow-y: auto;
+            background-color: lightgreen;
+        }
+        .fixed {
+            position: fixed;
+            top: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <!-- Nội dung header -->
+            Header Content
+        </div>
+        <div class="content">
+            <div class="left_main" id="leftMain">
+                <!-- Nội dung left main -->
+                Left Main Content
+            </div>
+            <div class="right_main">
+                <!-- Nội dung right main -->
+                Scrollable Content
+                <div style="height: 2000px;"> <!-- Nội dung dài để cuộn -->
+                    Long content here...
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        // JavaScript để thêm/loại bỏ class 'fixed' khi cuộn
+        window.addEventListener('scroll', function() {
+            var leftMain = document.getElementById('leftMain');
+            var headerHeight = document.querySelector('.header').offsetHeight;
+            if (window.scrollY >= headerHeight) {
+                leftMain.classList.add('fixed');
+            } else {
+                leftMain.classList.remove('fixed');
+            }
+        });
+    </script>
+</body>
+</html>

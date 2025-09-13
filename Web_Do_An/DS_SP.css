@@ -1,0 +1,153 @@
+.navbar_list-nintendo
+{
+    box-sizing: border-box;
+    width: 100%;
+    background-image: linear-gradient(rgb(157, 14, 14), rgb(0, 0, 0));
+    padding: 90px 81px 60px;   
+    margin-bottom: 80px;
+}
+.navbar_list-nintendo-container
+{
+    display: flex;
+    position: relative;
+}
+.navbar_nintendo-content
+{
+    max-width: 407px;
+    width: 100%;
+    font-family: arial;
+}
+.ab_subtitle
+{
+    font-size: 16px;
+    font-weight: 500;
+    line-height: calc(26/16);
+    color: #fff;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+.ab_title
+{
+    font-size: 32px;
+    line-height: calc(48/32);
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #fff;
+    margin-bottom: 11px;
+}
+.navbar_nintendo-content .ab_des
+{
+    margin-bottom: 60px;
+    color: #fff;
+}
+.ab_des
+{
+    font-size: 13px;
+    line-height: calc(21/13);
+    font-weight: 400;
+}
+.ab_action
+{
+    margin-bottom:30px;
+}
+.ab_action a
+{
+    text-decoration: none;
+    color: #fff;
+    background-color: red;
+    padding: 15px 21px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 5px;
+}
+.navbar_nintendo-img
+{
+    position: absolute;
+    top: -75px;
+    right: 0;
+}
+.navbar_nintendo-img img{
+    max-width: 536px;
+    width: 100%;
+}
+
+/* -------------------------------------------CSS LIST PRODUCT POKEMON---------------------------------------------------------------------------------- */
+
+.navbar_list-product-pokemon
+{
+    width: 100%;
+}
+.navbar_list-product-pokemon img
+{
+    width: 100%;
+}
+/* ========PAGINATION======== */
+.pagination {
+    margin: 20px auto 40px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .pagination a {
+    color: black;
+    float: left;
+    padding: 8px 16px;
+    text-decoration: none;
+    border: 1px solid #ddd;
+  }
+  
+  .pagination a.active {
+    background-color: red;
+    color: white;
+    border: 1px solid red;
+  }
+  
+  .pagination a:hover:not(.active) {background-color: #ddd;}
+  
+  .pagination a:first-child {
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+  }
+  
+  .pagination a:last-child {
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+  }
+
+  /* ======BỘ LỌC SẢN PHẨM======= */
+  .filter-section {
+    width: 300px;
+    margin: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.filter-group {
+    margin-bottom: 20px;
+}
+
+.filter-header {
+    background-color: #007bff;
+    color: white;
+    padding: 15px;
+    cursor: pointer;
+}
+
+.filter-header h3
+{
+    font-size: 10px;
+    font-weight: 400;
+}
+
+.filter-options {
+    display: none;
+    padding: 10px;
+    border: 1px solid #007bff;
+    border-top: none;
+}
+
+.filter-options label {
+    display: block;
+    margin-bottom: 5px;
+}

@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="Style.css">
+    <link rel="stylesheet" type="text/css" href="DS_SP.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <div id="main">
+        <!-- Đăng nhập/ Đăng kí -->
+ <div id="auth_form-container">
+  <div id="auth_form" class="auth_form">
+      <div class="auth_header">
+          <h3 class="auth_form_heading">Đăng ký</h3>
+          <span class="auth_form_switch">Đăng nhập</span>
+      </div>
+      <div class="auth_form_form">
+          <div class="auth_form-group">
+              <input type="text" id="email" class="auth_form-input" placeholder="Email của bạn">
+              <br>
+  
+              <input type="password" id="password" class="auth_form-input" placeholder="Nhập mật khẩu" pattern="^(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?!.*\s).*$" title="Please include at least 1 uppercase character, 1 lowercase character, and 1 number." required><br>
+              <input type="password" id="confirmPassword" class="auth_form-input" placeholder="Nhập lại mật khẩu"><br>
+          </div>
+      </div>
+      <div class="auth_form_aside">
+          <p class="auth_form-policy-text">
+              Bằng việc đăng kí, bạn đã đồng ý với chính sách của Nshop về
+              <a href="" class="auth_form-policy-link">
+                  Điều khoản dịch vụ
+              </a>&
+              <a href="" class="auth_form-policy-link">
+                  Chính sách bảo mật
+              </a>
+          </p>
+      </div>
+      <div class="auth_form-controls">
+          <button class="btn" onclick="document.getElementById('auth_form-container').style.display='none'" class="cancelbtn">
+              TRỞ LẠI
+          </button>
+          <button class="btn--primary" id="registerButton" type="submit" class="button" value="Submit">
+              ĐĂNG KÝ
+          </button>
+      </div>
+      
+  </div>
+ </div>
+ <!-- end auth form -->
+  <!-- Search -->
+<div id="search_form-container">
+  <div id="search_form" class="search_form">
+      <h3>
+          Tìm kiếm
+      </h3>
+      <div class="search_form-list">
+          <div class="search_form-icon">
+              <i style="font-size:24px" class="fa">&#xf002;</i>
+          </div>
+          <div class="search_form-search">
+              <input type="text" id="search" class="search_form-item" placeholder="Tìm kiếm sản phẩm" autofocus>
+          </div>
+      </div>
+          <div class="search_form-key">
+              <h4>
+                  Từ khóa nổi bật
+              </h4>
+              <div class="search_form_item-list">
+                  <a href="" class="search_form-item">Kotobukiya</a>
+                  <a href="" class="search_form-item"> Model Kit</a>
+                  <a href="" class="search_form-item"> Hexa Gear</a>
+                  <a href="" class="search_form-item">Pokemon</a>
+                  <a href="" class="search_form-item">PS5</a>
+                  <a href="" class="search_form-item">Nintendo Switch</a>
+                  <a href="" class="search_form-item">Zelda</a>
+                  <a href="" class="search_form-item">Phụ kiện game</a>
+                  <a href="" class="search_form-item">Đĩa game</a>
+                  <a href="" class="search_form-item">Mô hình</a>
+                  <a href="" class="search_form-item">Gundam</a>
+                  <a href="" class="search_form-item">Thú bông</a>
+                  <a href="" class="search_form-item">Kamen Rider</a>
+                  <a href="" class="search_form-item">Ultraman</a>
+                  <a href="" class="search_form-item">Xe</a>
+                  <a href="" class="search_form-item">Mecha Girl</a>
+              </div>
+      </div>
+
+  </div>
+</div>
+  <!-- end search form -->
+
+<div class="wrapper">
+      <div id="left_main">
+       <div class="left_main_logo">
+          <a href="Index.html" class="left_main_logo-link">
+              <img src="IMG/logo_nshop.webp" alt="logo_nshop">
+            </a>
+       </div>
+       <div class="left_main-menu">
+          <ul class="menu_list">
+              <li class="list-item">
+                  <a href="Index.html" class="list_item-link" id="link1">
+                      <i style="font-size:24px; margin-right: 5px;" class="fa">&#xf015;</i>
+                      TRANG CHỦ
+                  </a>
+              </li>
+              <li class="list-item">
+                  <a href="/" class="list_item-link" id="link2">
+                      <i style="font-size:24px; margin-right: 5px;" class="fa">&#xf187;</i>
+                      SẢN PHẨM MỚI
+                  </a>
+              </li>
+          </ul>
+       </div>
+       <!-- end left_main-menu -->
+       <div class="left_main-product">
+          <h2>Sản phẩm nổi bật</h2>
+          <ul class="left_main-product-list">
+              <li class="left_main-product-item">
+                  <div class="left_main-product-item-card">
+                      <a href="" class="left_main-product-item-card-link">
+                          <img src="IMG/Left_main_Product/mo_hinh_hexa_gear_v-thor___pawn_x1_night_stalkers_set_-_kotobukiya_627e7e5ee61c441bb24be01592c76d22_master.webp" alt="" class="left_main-product-item-card-img">
+                      </a>
+                      <div class="left_main-product-content">
+                          <h4 class="left_main-product-item-name">
+                              <a href="" class="left_main-product-link-name">
+                                 HEXA GEAR V-THOR & PAWN X1 NIGHT STALKERS SET - KOTOBUKIYA</a>
+                         </h4>
+                         <div class="left_main-product-item-prices">
+                             2,380,000₫
+                         </div>
+                      </div>
+                     
+                  </div>
+              </li>
+              <li class="left_main-product-item">
+                  <div class="left_main-product-item-card">
+                      <a href="" class="left_main-product-item-card-link">
+                          <img src="IMG/Left_main_Product/phim_co_akko_5108s_naraka_blade_point_-_rgb_hotswap_akko_switch_silver_03d8a45581924a93ac2cc0851fca7cc9_master.webp" alt="" class="left_main-product-item-card-img">
+                      </a>
+                      <div class="left_main-product-content">
+                          <h4 class="left_main-product-item-name">
+                              <a href="" class="left_main-product-link-name">
+                              Bàn phím cơ AKKO 5108S Naraka Blade Point - RGB / Hotswap / AKKO Switch Silver
+                              </a>
+                         </h4>
+                         <div class="left_main-product-item-prices">
+                             2,299,000₫
+                         </div>
+                      </div>
+                     
+                  </div>
+              </li>
+              <li class="left_main-product-item">
+                  <div class="left_main-product-item-card">
+                      <a href="" class="left_main-product-item-card-link">
+                          <img src="IMG/Left_main_Product/nendoroid_doll_kyojuro_rengoku_-_demon_slayer_kimetsu_no_yaiba_6752bc1f5a0546ef9b2d3705113213d9_master.webp" alt="" class="left_main-product-item-card-img">
+                      </a>
+                      <div class="left_main-product-content">
+                          <h4 class="left_main-product-item-name">
+                              <a href="" class="left_main-product-link-name">
+                                  Nendoroid Doll Kyojuro Rengoku - Demon Slayer Kimetsu No Yaiba</a>
+                         </h4>
+                         <div class="left_main-product-item-prices">
+                             1,999,000₫
+                         </div>
+                      </div>
+                     
+                  </div>
+              </li>
+              <li class="left_main-product-item">
+                  <div class="left_main-product-item-card">
+                      <a href="" class="left_main-product-item-card-link">
+                          <img src="IMG/Left_main_Product/mo_hinh_masked_rider_faiz_axel_form_-_figure-rise_standard_chinh_hang_cde5318596194f3286a37801d82b5cf0_master.webp" alt="" class="left_main-product-item-card-img">
+                          <div class="left_main-product-item-card-position">
+                              Hết hàng
+                          </div>
+                      </a>
+                      <div class="left_main-product-content">
+                          <h4 class="left_main-product-item-name">
+                              <a href="" class="left_main-product-link-name">
+                                  Masked Rider Faiz Axel Form - Figure-rise Standard</a>
+                         </h4>
+                         <div class="left_main-product-item-prices">
+                             790,000₫
+                         </div>
+                      </div>
+                     
+                  </div>
+              </li>
+          </ul>
+       </div>
+       <!-- end left main product -->
+       <div class="left_main-news">
+          <h2>Tin tức nổi bật</h2>
+          <ul class="left_main-news-list">
+              <li class="left_main-news-item">
+                  <div class="left_main-news-card">
+                      <a href="" class="left_main-news-card-link">
+                          <img src="IMG/news/ban_sao_cua_game_choi_cuoi_tuan_0bc5ef014b0f4f3db0f55577a2ecdeed.webp" alt="" class="left_main-news-card-img">
+                      </a>
+                      <div class="left_main-news-card-content">
+                          <a href="" class="left_main-news-card-content-link">
+                              <h4>
+                                  Bạn trữ đĩa game bằng cách nào? Xem thử cách làm của Sakurai và một số gợi ý khác tại đây
+                              </h4>
+                          </a>
+                          <p>Nhìn cách thiên tài Sakurai sưu tầm, tích trữ một lô một lốc các đĩa game từ xưa tới nay, thuộc tất cả các hệ máy chơi game của mình, nhiều đáng nể, nhưng lại ngăn nắp một cách chỉn chu. Bạn có thấy nhột khi ngó lại góc sưu tập đĩa game đang hơi bị bừa bộn của mình? </p>
+                      </div>
+                  </div>
+              </li>
+              <li class="left_main-news-item">
+                  <div class="left_main-news-card">
+                      <a href="" class="left_main-news-card-link">
+                          <img src="IMG/news/ng_lam_tro_len_lut_trong_12_game_nay_neu_muon_thuong_game_den_tan_cung_cbf5bec1c70243639f059650263f5055.webp" alt="" class="left_main-news-card-img">
+                      </a>
+                      <div class="left_main-news-card-content">
+                          <a href="" class="left_main-news-card-content-link">
+                              <h4>
+                                  Năm nay, vì sao tính Tiện lợi và Linh động trở thành một tiêu chí quan trọng hàng đầu khi chọn mua máy chơi game?
+                              </h4>
+                          </a>
+                          <p>Chọn một console chơi game bao gồm rất nhiều yếu tố để cân nhắc. Bạn có thể xem bài Trả...</p>
+                      </div>
+                  </div>
+              </li>
+              <li class="left_main-news-item">
+                  <div class="left_main-news-card">
+                      <a href="" class="left_main-news-card-link">
+                          <img src="IMG/news/phieu_luu_cd0437191b8742aa8d92e261926fc3f3.webp" alt="" class="left_main-news-card-img">
+                      </a>
+                      <div class="left_main-news-card-content">
+                          <a href="" class="left_main-news-card-content-link">
+                              <h4>
+                                  BẠN TRỮ ĐĨA GAME BẰNG CÁCH NÀO? XEM THỬ CÁCH LÀM CỦA SAKURAI VÀ MỘT SỐ GỢI Ý KHÁC TẠI ĐÂY
+                              </h4>
+                          </a>
+                          <p>Nhìn cách thiên tài Sakurai sưu tầm, tích trữ một lô một lốc các đĩa game từ xưa tới nay, thuộc tất cả các hệ máy chơi game của mình, nhiều đáng nể, nhưng lại ngăn nắp một cách chỉn chu. Bạn có thấy nhột khi ngó lại góc sưu tập đĩa game đang hơi bị bừa bộn của mình? </p>
+                      </div>
+                  </div>
+              </li>
+              <li class="left_main-news-item">
+                  <div class="left_main-news-card">
+                      <a href="" class="left_main-news-card-link">
+                          <img src="IMG/news/wo_long_fallen_dynasty_hay_sekiro_shadows_die_twice_0b8cca2f17bf4364ac09cbe0a2aaaad3.webp" alt="" class="left_main-news-card-img">
+                      </a>
+                      <div class="left_main-news-card-content">
+                          <a href="" class="left_main-news-card-content-link">
+                              <h4>
+                                  BẠN TRỮ ĐĨA GAME BẰNG CÁCH NÀO? XEM THỬ CÁCH LÀM CỦA SAKURAI VÀ MỘT SỐ GỢI Ý KHÁC TẠI ĐÂY
+                              </h4>
+                          </a>
+                          <p>Nhìn cách thiên tài Sakurai sưu tầm, tích trữ một lô một lốc các đĩa game từ xưa tới nay, thuộc tất cả các hệ máy chơi game của mình, nhiều đáng nể, nhưng lại ngăn nắp một cách chỉn chu. Bạn có thấy nhột khi ngó lại góc sưu tập đĩa game đang hơi bị bừa bộn của mình? </p>
+                      </div>
+                  </div>
+              </li>
+          </ul>
+       </div>
+       <!-- end left main news  -->
+       <div class="left_main-slideshow">
+          <h2>Chương trình khuyến mãi</h2>
+          <div class="left_main-container-slideshow">
+              <div class="left_main-slide-item">
+                  <img src="IMG/Slide_show_left_main_sale/dia_game_nintendo_switch_cu_gia_re_35ec1ab3591d4658a206f3db0b0f5d94.jpg" alt="">
+              </div>
+              <div class="left_main-slide-item">
+                  <img src="IMG/Slide_show_left_main_sale/may_game_nintendo_switch_cu_gia_re_1e0a4f7531d6441c95bcbfdd20ab0dc4.webp" alt="">
+              </div>
+              <a class="prev" ><i style="font-size:30px" class="fa">&#xf137;</i></a>
+              <a class="next" ><i style="font-size:30px" class="fa">&#xf138;</i></a>
+          </div>
+      </div>
+       <!-- end left main slide show -->
+       <div class="left_main-video">
+          <h2>Video nổi bật</h2>
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/Te-O4RJiJLo?si=2vs07APMTq6Nb-1H" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+       </div>
+       <!-- end left main video -->
+      </div>
+      <div class="right_main">
+          <div class="right_main-navigation-bar">
+              <div class="cointainer_navigation-bar">
+                  <ul class="navigation-list-left">
+                      <li class="navigation-left-item">
+                          <a class="navigation-left-item-link" href="Nintendo.html">
+                              <img src="IMG/ICON_NAV/icon_nav_1.webp" alt="nitendo">
+                              <div class="navigation-left-item-name">Nintendo</div>
+                              <ul class="navigation_list_left-lv1">
+                                  <li class="navigation_left-item-lv1">
+                                      <a href="Nintendo.html" class="navigation_left-item-link-lv1">Máy Nintendo Switch</a>
+                                  </li>
+                                  <li class="navigation_left-item-lv1">
+                                      <a href="Nintendo.html" class="navigation_left-item-link-lv1">Game Nintendo Switch</a>
+                                  </li>
+                                  <li class="navigation_left-item-lv1">
+                                      <a href="Nintendo.html" class="navigation_left-item-link-lv1">Game Switch cũ</a>
+                                  </li>
+                                  <li class="navigation_left-item-lv1">
+                                      <a href="" class="navigation_left-item-link-lv1">Phụ kiện Nintendo Switch <span>>></span>
+                                          <ul class="navigation_list-left-lv2">
+                                              <li class="navigation_left-item-lv2">
+                                                  <a href="" class="navigation_left-item-link-lv2">Tay cầm Nintendo Switch</a>
+                                              </li>
+                                              <li class="navigation_left-item-lv2">
+                                                  <a href="" class="navigation_left-item-link-lv2">Phụ kiện cho tay cầm & Joy-con</a>
+                                              </li>
+                                              <li class="navigation_left-item-lv2">
+                                                  <a href="" class="navigation_left-item-link-lv2">Miếng dán bảo vệ màn hình Switch</a>
+                                              </li>
+                                              <li class="navigation_left-item-lv2">
+                                                  <a href="" class="navigation_left-item-link-lv2">Cover Case ốp lưng & Bóp đựng máy Switch</a>
+                                              </li>
+                                              <li class="navigation_left-item-lv2">
+                                                  <a href="" class="navigation_left-item-link-lv2">Hộp đựng băng game & Đế đựng</a>
+                                              </li>
+                                              <li class="navigation_left-item-lv2">
+                                                  <a href="" class="navigation_left-item-link-lv2">Adapter - Cáp sạc</a>
+                                              </li>
+                                              <li class="navigation_left-item-lv2">
+                                                  <a href="" class="navigation_left-item-link-lv2">Thẻ nhớ cho Nintendo Switch</a>
+                                              </li>
+                                          </ul>
+                                      </a>
+                                  </li>
+                                  <li class="navigation_left-item-lv1">
+                                      <a href="" class="navigation_left-item-link-lv1">Phụ kiện Switch Oled <span>>></span>
+                                          <ul class="navigation_list-left-lv2">
+                                              <li class="navigation_left-item-lv2">
+                                                  <a href="" class="navigation_left-item-link-lv2">Tay cầm Nintendo Switch Oled</a>
+                                              </li>
+                                              <li class="navigation_left-item-lv2">
+                                                  <a href="" class="navigation_left-item-link-lv2">Phụ kiện cho tay cầm & Joy-con</a>
+                                              </li>
+                                              <li class="navigation_left-item-lv2">
+                                                  <a href="" class="navigation_left-item-link-lv2">Miếng dán bảo vệ màn hình Switch Oled</a>
+                                              </li>
+                                              <li class="navigation_left-item-lv2">
+                                                  <a href="" class="navigation_left-item-link-lv2">Cover Case ốp lưng & Bóp đựng máy Switch Oled</a>
+                                              </li>
+                                              <li class="navigation_left-item-lv2">
+                                                  <a href="" class="navigation_left-item-link-lv2">Hộp đựng băng game & Đế đựng</a>
+                                              </li>
+                                              <li class="navigation_left-item-lv2">
+                                                  <a href="" class="navigation_left-item-link-lv2">Adapter - Cáp sạc</a>
+                                              </li>
+                                          </ul>
+                                      </a>
+                                  </li>
+                                  <li class="navigation_left-item-lv1">
+                                      <a href="" class="navigation_left-item-link-lv1">Phụ kiện Switch Lite <span>>></span> 
+                                          <ul class="navigation_list-left-lv2">
+                                              <li class="navigation_left-item-lv2">
+                                                  <a href="" class="navigation_left-item-link-lv2">Tay cầm Nintendo Switch Lite</a>
+                                              </li>
+                                              <li class="navigation_left-item-lv2">
+                                                  <a href="" class="navigation_left-item-link-lv2">Phụ kiện cho tay cầm & Joy-con</a>
+                                              </li>
+                                              <li class="navigation_left-item-lv2">
+                                                  <a href="" class="navigation_left-item-link-lv2">Miếng dán bảo vệ màn hình Switch Lite</a>
+                                              </li>
+                                              <li class="navigation_left-item-lv2">
+                                                  <a href="" class="navigation_left-item-link-lv2">Cover Case ốp lưng & Bóp đựng máy Switch Lite</a>
+                                              </li>
+                                              <li class="navigation_left-item-lv2">
+                                                  <a href="" class="navigation_left-item-link-lv2">Hộp đựng băng game & Đế đựng</a>
+                                              </li>
+                                              <li class="navigation_left-item-lv2">
+                                                  <a href="" class="navigation_left-item-link-lv2">Adapter - Cáp sạc</a>
+                                              </li>
+                                              <li class="navigation_left-item-lv2">
+                                                  <a href="" class="navigation_left-item-link-lv2">Thẻ nhớ cho Nintendo Switch</a>
+                                              </li>
+                                          </ul>
+                                      </a>
+                                  </li>
+                                  <li class="navigation_left-item-lv1">
+                                      <a href="" class="navigation_left-item-link-lv1">Amiibo</a>
+                                  </li>
+                                  <li class="navigation_left-item-lv1">
+                                      <a href="" class="navigation_left-item-link-lv1">Máy game cũ giá rẻ</a>
+                                  </li>
+                              </ul>
+                          </a>
+                      </li>
+                      <li class="navigation-left-item">
+                          <a href="" class="navigation-left-item-link">
+                              <img src="IMG/ICON_NAV/icon_nav_2.webp" alt="playstation">
+                          <div class="navigation-left-item-name">Playstation</div>
+                          <ul class="navigation_list_left-lv1">
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Máy game PS5</a>
+                              </li>
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Mua game PS5</a>
+                              </li>
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Game PS4</a>
+                              </li>
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Phụ kiện PS4 & PS5</a>
+                              </li>
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Tìm hiểu PS5</a>
+                              </li>
+                          </ul>
+                          </a>
+                      </li>
+                      <li class="navigation-left-item">
+                          <a href="" class="navigation-left-item-link">
+                              <img src="IMG/ICON_NAV/icon_nav_5.webp" alt="gundam">
+                          <div class="navigation-left-item-name">Gundam</div>
+                          <ul class="navigation_list_left-lv1">
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Gundam SD</a>
+                              </li>
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Gundam HG</a>
+                              </li>
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Gundam RG</a>
+                              </li>
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Gundam MG</a>
+                              </li>
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Gundam PG</a>
+                              </li>
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Gundam khác<span>>></span>
+                                      <ul class="navigation_list-left-lv2">
+                                          <li class="navigation_left-item-lv2">
+                                              <a href="" class="navigation_left-item-link-lv2">Gundam ráp sẵn</a>
+                                          </li>
+                                      </ul>
+                                  </a>
+                              </li>
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">30 MINNUTES MISSION</a>
+                              </li>
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Dụng cụ ráp mô hình Hobby Mio <span>>></span>
+                                      <ul class="navigation_list-left-lv2">
+                                          <li class="navigation_left-item-lv2">
+                                              <a href="" class="navigation_left-item-link-lv2">Bút sơn mô hình Hobby Mio Marker</a>
+                                          </li>
+                                      </ul>
+                                  </a>
+                              </li>
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Phụ kiện ráp Gundam khác <span>>></span>
+                                  <ul class="navigation_list-left-lv2">
+                                      <li class="navigation_left-item-lv2">
+                                          <a href="" class="navigation_left-item-link-lv2">Gundam marker kẻ lằn tô màu</a>
+                                      </li>
+                                      <li class="navigation_left-item-lv2">
+                                          <a href="" class="navigation_left-item-link-lv2">Dụng cụ sơn Gundam</a>
+                                      </li>
+                                  </ul>
+                                  </a>
+                              </li>
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Blog Gundam</a>
+                              </li>
+                          </ul>
+                          </a>
+                      </li>
+                      <li class="navigation-left-item">
+                          <a href="" class="navigation-left-item-link">
+                              <img src="IMG/ICON_NAV/icon_nav_7.webp" alt="pokemon">
+                          <div class="navigation-left-item-name">Pokemon</div>
+                          <ul class="navigation_list_left-lv1">
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Thẻ bài Pokemon <span>>></span>
+                                  <ul class="navigation_list-left-lv2">
+                                      <li class="navigation_left-item-lv2">
+                                          <a href="" class="navigation_left-item-link-lv2">Phụ kiện chơi bài Pokemon</a>
+                                      </li>
+                                  </ul>
+                                  </a>
+                              </li>
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Mô hình Pokemon Moncolle</a>
+                              </li>
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Pokemon Plamo Collection</a>
+                              </li>
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Pokemon Pokepeace</a>
+                              </li>
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Pokemon Keeppley</a>
+                              </li>
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Thú Bông Pokemon</a>
+                              </li>
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Mô hình Pokemon tổng hợp</a>
+                              </li>
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Vật phẩm Pokemon thú vị</a>
+                              </li>
+                              <li class="navigation_left-item-lv1">
+                                  <a href="" class="navigation_left-item-link-lv1">Điểm tin Pokemon</a>
+                              </li>
+                          </ul>
+                          </a>
+                      </li>
+                  </ul>
+                  <ul class="navigation-list-right">
+                      <li class="navigation-right-item">
+                          <button class="button_nav_right-item" id="auth_form-icon" onclick="document.getElementById('auth_form-container').style.display='block'">
+                              <i style="font-size:20px" class="fa">&#xf2c0;</i> 
+                          </button>
+                      </li>
+
+                      
+                      <li class="navigation-right-item">
+                          <button class="button_nav_right-item" id="search_form-icon" onclick="document.getElementById('search_form-container').style.display='block'">
+                              <i style="font-size:20px" class="fa">&#xf002;</i>
+                      </button>
+                      </li>
+
+
+                      <li class="navigation-right-item">
+                          <button class="button_nav_right-item">
+                          <a href="" class="navigation-right-item-link">
+                              <i style="font-size:20px" class="fa">&#xf290;</i>
+                          </a>
+                      </button>
+                      </li>
+                  </ul>
+                  
+              </div>
+              
+          </div>
+           <!-- Đăng nhập/ Đăng kí -->
+
+
+
+
+
+                <!--Danh sách sp Nintendo -->
+                <div class="navbar_list-nintendo">
+                    <div class="navbar_list-nintendo-container">
+                        <div class="navbar_nintendo-content">
+                            <h4 class="ab_subtitle">PLAY ANYTIME, ANYWHERE</h4>
+                            <h3 class="ab_title">NINTENDO SWITCH </h3>
+                            <div class="ab_des">
+                                Mua Nintendo Switch tại nShop khác biệt với những cửa hàng khác ở việc bạn không bị "bỏ rơi" sau khi hoàn tất giao dịch mà cửa hàng còn thực hiện các chính sách chăm sóc khách hàng của mình về sau.
+                            </div>
+                            <div class="ab_action">
+                                    <a href="">Xem ngay</a>  
+                            </div>
+                        </div>
+                        <div class="navbar_nintendo-img">
+                            <img src="IMG/DS_Nintendo/nintendo-head-img_39736f90bbad4dc4a37b673a67361e8a.webp" alt="">
+                        </div>
+                    </div>
+                </div>
+
+
+                <!--Hết danh sách sản phẩm -->
+
+                <div class="rightmain_product">
+                    <div class="right_main-product-menu">
+                        <h3>
+                            Mua máy Nintendo Switch Việt Nam
+                        </h3>
+                        <div class="right_main-product-dropdown">
+                            <button onclick="myFunction1()" class="dropbtn">☰</button>
+                                <div id="myDropdown1" class="dropdown-content">
+                                    <a href="">Nintendo</a>
+                                    <a href="">Playstation</a>
+                                    <a href="">Gundam</a>
+                                    <a href="pokemon">Pokemon</a>
+                                </div>
+                        </div>
+                    </div>
+                    <div id="rightmain_product-flex">
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/_luong_tot_mua_lam_qua_tang_sinh_nhat_ki_niem_khen_thuong_dip_dac_biet_d914983c16034a6b8c533caff503b925_master.jpg" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+    
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/_pokemon_tcg_chinh_hang_chat_luong_cao_gia_re__nho_gon_in_hinh_dep_mat_e2133e80413741bf9a42d2bd25ef529e_master.webp" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+    
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/at_chinh_hang_gom_nhieu_the_bai_ngau_nhien_in_hinh_dep_sac_net_suu_tam_b29528868564418b9ecb51022035aaae_master.webp" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+    
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/hat_chinh_hang_hinh_dep_mat_chi_tiet_ngau_nhien_qua_tang_be_nho_tre_em_e986493ec667428fbaba2e772f480383_master.jpg" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+    
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/n_ban_do_choi_moncolle_mx-02_gigantamax_charizard_takara_tomy_nhat_ban_43fdd851ce84447f9f5d05cbe07e5fd5_master.webp" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+    
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/ng_chuyen_ban_do_choi_pokemon_moncolle_ml-30_miraidon_takara_tomy_nhat_2642fb16f4a34a48b7b7ce2e6adc3165_master.webp" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+    
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/er_box_hang_thiet_chinh_hang_mau_sac_dep_mat_random_ngau_nhien_may_man_ac308a135d664eaba6cae10bba59a923_master.webp" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+    
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/_luong_tot_mua_lam_qua_tang_sinh_nhat_ki_niem_khen_thuong_dip_dac_biet_d914983c16034a6b8c533caff503b925_master.jpg" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/_luong_tot_mua_lam_qua_tang_sinh_nhat_ki_niem_khen_thuong_dip_dac_biet_d914983c16034a6b8c533caff503b925_master.jpg" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/_luong_tot_mua_lam_qua_tang_sinh_nhat_ki_niem_khen_thuong_dip_dac_biet_d914983c16034a6b8c533caff503b925_master.jpg" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/_luong_tot_mua_lam_qua_tang_sinh_nhat_ki_niem_khen_thuong_dip_dac_biet_d914983c16034a6b8c533caff503b925_master.jpg" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/_luong_tot_mua_lam_qua_tang_sinh_nhat_ki_niem_khen_thuong_dip_dac_biet_d914983c16034a6b8c533caff503b925_master.jpg" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/_luong_tot_mua_lam_qua_tang_sinh_nhat_ki_niem_khen_thuong_dip_dac_biet_d914983c16034a6b8c533caff503b925_master.jpg" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/_luong_tot_mua_lam_qua_tang_sinh_nhat_ki_niem_khen_thuong_dip_dac_biet_d914983c16034a6b8c533caff503b925_master.jpg" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/_luong_tot_mua_lam_qua_tang_sinh_nhat_ki_niem_khen_thuong_dip_dac_biet_d914983c16034a6b8c533caff503b925_master.jpg" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/_luong_tot_mua_lam_qua_tang_sinh_nhat_ki_niem_khen_thuong_dip_dac_biet_d914983c16034a6b8c533caff503b925_master.jpg" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/_luong_tot_mua_lam_qua_tang_sinh_nhat_ki_niem_khen_thuong_dip_dac_biet_d914983c16034a6b8c533caff503b925_master.jpg" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/_luong_tot_mua_lam_qua_tang_sinh_nhat_ki_niem_khen_thuong_dip_dac_biet_d914983c16034a6b8c533caff503b925_master.jpg" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/_luong_tot_mua_lam_qua_tang_sinh_nhat_ki_niem_khen_thuong_dip_dac_biet_d914983c16034a6b8c533caff503b925_master.jpg" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/_luong_tot_mua_lam_qua_tang_sinh_nhat_ki_niem_khen_thuong_dip_dac_biet_d914983c16034a6b8c533caff503b925_master.jpg" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/_luong_tot_mua_lam_qua_tang_sinh_nhat_ki_niem_khen_thuong_dip_dac_biet_d914983c16034a6b8c533caff503b925_master.jpg" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/_luong_tot_mua_lam_qua_tang_sinh_nhat_ki_niem_khen_thuong_dip_dac_biet_d914983c16034a6b8c533caff503b925_master.jpg" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/_luong_tot_mua_lam_qua_tang_sinh_nhat_ki_niem_khen_thuong_dip_dac_biet_d914983c16034a6b8c533caff503b925_master.jpg" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rightmain_product-card">
+                            <img src="IMG/New_Product/_luong_tot_mua_lam_qua_tang_sinh_nhat_ki_niem_khen_thuong_dip_dac_biet_d914983c16034a6b8c533caff503b925_master.jpg" alt="">
+                            <div class="rightmain_product-card-content">
+                                <a href="" class="rightmain_product-card-name">
+                                    <h4>
+                                        Sleeves bọc bảo vệ bài Pokemon TCG chính hãng
+                                    </h4>
+                                </a>
+                                <div class="rightmain_product-card-prices">
+                                    90,000₫
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                </div>
+</div>
+        
+      <!-- footer -->
+    
+      <footer>
+        <div class="footer_media">
+            <span>Theo dõi nShop tại</span>
+            <a href="" class="footer_media-item">
+                <img src="IMG/Icon_footer_media/Facebook.webp" alt="">
+            </a>
+            <a href="" class="footer_media-item">
+                <img src="IMG/Icon_footer_media/Instagram.webp" alt="">
+            </a>
+            <a href="" class="footer_media-item">
+                <img src="IMG/Icon_footer_media/Tiktok.webp" alt="">
+            </a>
+            <a href="" class="footer_media-item">
+                <img src="IMG/Icon_footer_media/YouTube.webp" alt="">
+            </a>
+        </div>
+        <div class="footer_footer">
+            <div class="footer_footer-container">
+                <div class="footer_footer-item">
+                    <h4>NSHOP GAME & HOBBY</h4>
+                    <p>Đăng ký theo Giấy chứng nhận đăng ký kinh doanh Công Ty TNHH Thương Mại nShop với MST: 0316713247. Cấp ngày 08/02/2021 tại Sở kế hoạch Đầu tư TP. Hồ Chí Minh. nShop - Game & Hobby là cửa hàng Video Game & Đồ chơi Nhật Bản ra mắt từ 2011 & chuyển đổi lên mô hình hệ thống doanh nghiệp vào 2021 để phục vụ khách hàng tốt hơn.</p>
+                    <img src="IMG/BoCongThuong.webp" alt="">
+                </div>
+               
+                <div class="footer_footer-item">
+                    <h4>ĐỊA CHỈ LIÊN HỆ</h4>
+                    <ul class="footer_footer-list-lv1" style="width: 325px;">
+                        <li class="footer_footer-item-lv1">nShop Hà Nội: 190 Kim Mã, Q. Ba Đình</li>
+                        <li class="footer_footer-item-lv1">nShop Q1: 239 Trần Quang Khải Q.1</li>
+                        <li class="footer_footer-item-lv1">nShop Q10: 66 Thành Thái P.12 Q.10</li>
+                        <li class="footer_footer-item-lv1">nShop Q7: Kiot X01.114 Sunrise Plaza 27 Nguyễn Hữu Thọ P.Tân Hưng Q.7</li>
+                        <li class="footer_footer-item-lv1">nShop Aeon Mall Tân Phú: Lot S6 tầng 2</li>
+                        <li class="footer_footer-item-lv1">nShop Aeon Mall Bình Tân: Lot S3 tầng 2</li>
+                        <li class="footer_footer-item-lv1">Hotline (Hà Nội): 0966190676</li>
+                        <li class="footer_footer-item-lv1">Hotline (TPHCM): 0903843263</li>
+                        <li class="footer_footer-item-lv1">Email: game@nshop.com.vn</li>
+                    </ul>
+                </div>
+                <div class="footer_footer-item">
+                    <h4>THÔNG TIN</h4>
+                    <ul class="footer_footer-list-lv1">
+                        <li class="footer_footer-item-lv1">Quy định chung</li>
+                        <li class="footer_footer-item-lv1">Chính sách bảo mật thông tin</li>
+                        <li class="footer_footer-item-lv1">Chính sách giá</li>
+                        <li class="footer_footer-item-lv1">Chính sách vận chuyển</li>
+                        <li class="footer_footer-item-lv1">Chính sách đổi trả</li>
+                        <li class="footer_footer-item-lv1">Chính sách bảo hành</li>
+                    </ul>
+                </div>
+                <div class="footer_footer-item">
+                    <h4>VỀ NSHOP</h4>
+                    <ul class="footer_footer-list-lv1">
+                        <li class="footer_footer-item-lv1">Liên hệ</li>
+                        <li class="footer_footer-item-lv1">Giới thiệu nShop</li>
+                        <li class="footer_footer-item-lv1">Nintendo Shop</li>
+                        <li class="footer_footer-item-lv1">Phân phối - Hợp tác</li>
+                        <li class="footer_footer-item-lv1">Hướng dẫn thanh toán</li>
+                        <li class="footer_footer-item-lv1">Tuyển dụng</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+    <script src="Nshop.js"></script>
+</body>
+</html>
